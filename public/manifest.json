@@ -1,0 +1,12 @@
+{
+  "name": "ひさしぶり",
+  "short_name": "ひさしぶり",
+  "description": "大切な人と最後に会った日を記録し、そろそろ会いたいを見える化する",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111318",
+  "theme_color": "#111318",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

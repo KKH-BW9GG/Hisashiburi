@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --bg:       #0C0E14;
+  --bg2:      #161920;
+  --bg3:      #1E2130;
+  --text:     #E0E2EC;
+  --text-sub: #7880A0;
+  --border:   #2A2E45;
+}
+
+@layer base {
+  html {
+    font-family: 'Noto Sans JP', 'Hiragino Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background-color: var(--bg);
+    color: var(--text);
+  }
+  body { margin: 0; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fadeUp 0.4s ease-out both; }
+
+@keyframes pop {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+.pop { animation: pop 0.3s ease-out; }
+
+.card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+@keyframes overlayIn {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.overlay-in { animation: overlayIn 0.25s ease-out both; }
